@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}ホーム - Flask Webアプリ{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1>Flaskへようこそ！</h1>
+    <p class="subtitle">PythonでWebアプリケーションを簡単に構築</p>
+    <p class="time">現在時刻: {{ current_time.strftime('%Y年%m月%d日 %H:%M:%S') }}</p>
+</div>
+
+<div class="features">
+    <div class="feature-card">
+        <h2>🚀 高速開発</h2>
+        <p>Flaskを使って素早くWebアプリケーションをプロトタイピング</p>
+    </div>
+    <div class="feature-card">
+        <h2>🎨 柔軟性</h2>
+        <p>必要な機能だけを追加できる軽量フレームワーク</p>
+    </div>
+    <div class="feature-card">
+        <h2>📚 シンプル</h2>
+        <p>学習しやすく、初心者にも優しい設計</p>
+    </div>
+</div>
+{% endblock %}

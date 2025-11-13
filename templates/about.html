@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}アバウト - Flask Webアプリ{% endblock %}
+
+{% block content %}
+<div class="content-section">
+    <h1>このアプリについて</h1>
+
+    <div class="about-content">
+        <h2>Flaskとは？</h2>
+        <p>
+            Flaskは、Pythonで書かれた軽量なWebアプリケーションフレームワークです。
+            シンプルで使いやすく、小規模から大規模なアプリケーションまで幅広く対応できます。
+        </p>
+
+        <h2>このアプリの特徴</h2>
+        <ul>
+            <li>レスポンシブデザイン</li>
+            <li>複数のページとルーティング</li>
+            <li>テンプレート継承によるコードの再利用</li>
+            <li>フォーム処理</li>
+            <li>エラーハンドリング</li>
+        </ul>
+
+        <h2>技術スタック</h2>
+        <ul>
+            <li><strong>Backend:</strong> Python 3 + Flask</li>
+            <li><strong>Frontend:</strong> HTML5, CSS3</li>
+            <li><strong>Template Engine:</strong> Jinja2</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}
